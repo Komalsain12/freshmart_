@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMart - Productos Frescos Entregados Rápido</title>
+    <meta name="description" content="Recibe productos frescos de la granja en tu puerta en menos de 30 minutos. Calidad garantizada, conveniencia entregada.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="container">
+                <div class="top-bar-content">
+                    <div class="location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Entregar en: </span>
+                        <span class="location-text">Nueva Delhi, India</span>
+                    </div>
+                    <div class="top-bar-info">
+                        <span>Entrega gratis en pedidos superiores a ₹2000</span>
+                        <span>•</span>
+                        <span>Soporte al cliente 24/7</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <div class="main-header">
+            <div class="container">
+                <div class="header-content">
+                    <!-- Logo -->
+                    <div class="logo">
+                        <div class="logo-icon">F</div>
+                        <span class="logo-text">FreshMart</span>
+                    </div>
+
+                    <!-- Search Bar -->
+                    <div class="search-container">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Buscar productos, marcas y más...">
+                        </div>
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="header-actions">
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-heart"></i>
+                            <span>Favoritos</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-user"></i>
+                            <span>Cuenta</span>
+                        </a>
+                        <button id="cart-btn" class="action-btn cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Carrito</span>
+                            <span id="cart-badge" class="cart-badge" style="display: none;">0</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Productos Frescos
+                        <span class="hero-accent">Entregados Rápido</span>
+                    </h1>
+                    <p class="hero-description">
+                        Recibe productos frescos de la granja en tu puerta en menos de 30 minutos. 
+                        Calidad garantizada, conveniencia entregada.
+                    </p>
+                    <div class="hero-buttons">
+                        <button id="shop-now-btn" class="btn btn-primary">
+                            Comprar Ahora
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button id="browse-categories-btn" class="btn btn-outline">Ver Categorías</button>
+                    </div>
+                    
+                    <!-- Trust Indicators -->
+                    <div class="trust-indicators">
+                        <div class="trust-item">
+                            <i class="fas fa-truck"></i>
+                            <span>Entrega Gratis</span>
+                        </div>
+                        <div class="trust-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>100% Fresco</span>
+                        </div>
+                        <div class="trust-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Entrega en 30min</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&h=600&fit=crop" alt="Productos frescos">
+                    <div class="hero-badge">
+                        <i class="fas fa-star"></i>
+                        <span>4.9/5 Calificación</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Comprar por Categoría</h2>
+                <p>Explora nuestra amplia gama de productos frescos y de calidad organizados por categoría</p>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card fruits">
+                    <div class="category-content">
+                        <div class="category-info">
+                            <i class="fas fa-apple-alt"></i>
+                            <h3>Frutas Frescas</h3>
+                            <p>Frutas de temporada frescas de la finca</p>
+                            <small>156 productos</small>
+                        </div>
+                        <div class="category-bg-icon">
+                            <i class="fas fa-apple-alt"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-card vegetables">
+                    <div class="category-content">
+                        <div class="category-info">
+                            <i class="fas fa-carrot"></i>
+                            <h3>Verduras</h3>
+                            <p>Orgánicas y de origen local</p>
+                            <small>203 productos</small>
+                        </div>
+                        <div class="category-bg-icon">
+                            <i class="fas fa-carrot"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-card dairy">
+                    <div class="category-content">
+                        <div class="category-info">
+                            <i class="fas fa-glass-whiskey"></i>
+                            <h3>Lácteos y Huevos</h3>
+                            <p>Frescos de granjas locales</p>
+                            <small>89 productos</small>
+                        </div>
+                        <div class="category-bg-icon">
+                            <i class="fas fa-glass-whiskey"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-card beverages">
+                    <div class="category-content">
+                        <div class="category-info">
+                            <i class="fas fa-coffee"></i>
+                            <h3>Bebidas</h3>
+                            <p>Bebidas para todos los gustos</p>
+                            <small>124 productos</small>
+                        </div>
+                        <div class="category-bg-icon">
+                            <i class="fas fa-coffee"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="featured-products" class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2>Productos Destacados</h2>
+                    <p>Favoritos seleccionados a mano y artículos más vendidos</p>
+                </div>
+                <button class="btn btn-outline">Ver Todo →</button>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400&h=400&fit=crop" alt="Plátanos Orgánicos">
+                        <div class="product-badges">
+                            <span class="badge discount">18% OFF</span>
+                            <span class="badge organic">Orgánico</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.5 (127)</span>
+                        </div>
+                        <h3>Plátanos Orgánicos</h3>
+                        <p class="unit">1 racimo (6-8 piezas)</p>
+                        <div class="price">
+                            <span class="current-price">₹89</span>
+                            <span class="original-price">₹109</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="addToCart('1', 'Plátanos Orgánicos', 89, 'https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400&h=400&fit=crop', '1 racimo (6-8 piezas)')">
+                            <i class="fas fa-plus"></i> Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=400&h=400&fit=crop" alt="Fresas Frescas">
+                        <div class="product-badges">
+                            <span class="badge bestseller">Más Vendido</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8 (89)</span>
+                        </div>
+                        <h3>Fresas Frescas</h3>
+                        <p class="unit">Envase de 1 lb</p>
+                        <div class="price">
+                            <span class="current-price">₹149</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="addToCart('2', 'Fresas Frescas', 149, 'https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=400&h=400&fit=crop', 'Envase de 1 lb')">
+                            <i class="fas fa-plus"></i> Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=400&h=400&fit=crop" alt="Aguacates - Listos para Comer">
+                        <div class="product-badges">
+                            <span class="badge discount">25% OFF</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.6 (156)</span>
+                        </div>
+                        <h3>Aguacates - Listos para Comer</h3>
+                        <p class="unit">Cada uno</p>
+                        <div class="price">
+                            <span class="current-price">₹59</span>
+                            <span class="original-price">₹79</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="addToCart('3', 'Aguacates - Listos para Comer', 59, 'https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=400&h=400&fit=crop', 'Cada uno')">
+                            <i class="fas fa-plus"></i> Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=400&h=400&fit=crop" alt="Espinacas Baby Orgánicas">
+                        <div class="product-badges">
+                            <span class="badge organic">Orgánico</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.4 (203)</span>
+                        </div>
+                        <h3>Espinacas Baby Orgánicas</h3>
+                        <p class="unit">Bolsa de 150g</p>
+                        <div class="price">
+                            <span class="current-price">₹99</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="addToCart('4', 'Espinacas Baby Orgánicas', 99, 'https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=400&h=400&fit=crop', 'Bolsa de 150g')">
+                            <i class="fas fa-plus"></i> Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1518864677321-888c97d10c21?w=400&h=400&fit=crop" alt="Champiñones Frescos">
+                        <div class="product-badges">
+                            <span class="badge fresh">Fresco de Granja</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7 (78)</span>
+                        </div>
+                        <h3>Champiñones Frescos</h3>
+                        <p class="unit">Por 250g</p>
+                        <div class="price">
+                            <span class="current-price">₹129</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="addToCart('5', 'Champiñones Frescos', 129, 'https://images.unsplash.com/photo-1518864677321-888c97d10c21?w=400&h=400&fit=crop', 'Por 250g')">
+                            <i class="fas fa-plus"></i> Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&h=400&fit=crop" alt="Leche Entera Orgánica">
+                        <div class="product-badges">
+                            <span class="badge discount">14% OFF</span>
+                            <span class="badge organic">Orgánico</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.5 (234)</span>
+                        </div>
+                        <h3>Leche Entera Orgánica</h3>
+                        <p class="unit">1 litro</p>
+                        <div class="price">
+                            <span class="current-price">₹119</span>
+                            <span class="original-price">₹139</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="addToCart('6', 'Leche Entera Orgánica', 119, 'https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&h=400&fit=crop', '1 litro')">
+                            <i class="fas fa-plus"></i> Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=400&fit=crop" alt="Pan de Masa Madre Artesanal">
+                        <div class="product-badges">
+                            <span class="badge fresh">Fresco de Panadería</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9 (167)</span>
+                        </div>
+                        <h3>Pan de Masa Madre Artesanal</h3>
+                        <p class="unit">1 barra</p>
+                        <div class="price">
+                            <span class="current-price">₹179</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="addToCart('7', 'Pan de Masa Madre Artesanal', 179, 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&h=400&fit=crop', '1 barra')">
+                            <i class="fas fa-plus"></i> Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=400&h=400&fit=crop" alt="Verduras Mixtas Orgánicas">
+                        <div class="product-badges">
+                            <span class="badge discount">20% OFF</span>
+                            <span class="badge organic">Orgánico</span>
+                        </div>
+                        <button class="wishlist-btn">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.6 (312)</span>
+                        </div>
+                        <h3>Verduras Mixtas Orgánicas</h3>
+                        <p class="unit">Mezcla de 1 kg</p>
+                        <div class="price">
+                            <span class="current-price">₹199</span>
+                            <span class="original-price">₹249</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="addToCart('8', 'Verduras Mixtas Orgánicas', 199, 'https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=400&h=400&fit=crop', 'Mezcla de 1 kg')">
+                            <i class="fas fa-plus"></i> Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Entrega Rápida</h3>
+                    <p>Recibe tus productos en menos de 30 minutos, garantizado fresco y a tiempo.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Garantía de Calidad</h3>
+                    <p>100% de satisfacción garantizada. Si no estás contento, lo solucionaremos.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Mejores Precios</h3>
+                    <p>Precios competitivos con descuentos regulares y ofertas especiales para nuestros clientes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Tu Carrito (<span id="cart-count">0</span> productos)</h2>
+                <button onclick="closeCart()" class="close-btn">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-items">
+                <div class="text-center py-8">
+                    <p class="text-muted">Tu carrito está vacío</p>
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div class="delivery-info">
+                    <div class="info-item">
+                        <span class="icon">📍</span>
+                        <div>
+                            <p><strong>Dirección de Entrega</strong></p>
+                            <p class="text-muted">Nueva Delhi, India</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">💳</span>
+                        <div>
+                            <p><strong>Método de Pago</strong></p>
+                            <p class="text-muted">Efectivo contra entrega</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="cart-total-section">
+                    <div class="total-line">
+                        <span><strong>Total:</strong></span>
+                        <span id="cart-total"><strong>₹0</strong></span>
+                    </div>
+                    <button onclick="placeOrder()" class="place-order-btn">
+                        Realizar Pedido - ₹<span id="order-total">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
